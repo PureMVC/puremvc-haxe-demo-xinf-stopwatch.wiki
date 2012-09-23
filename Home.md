@@ -10,6 +10,9 @@ This demo illustrates the use of the [StateMachine Utility](https://github.com/P
 ## Status
 Production - [Version 1.1](https://github.com/PureMVC/puremvc-haxe-demo-xinf-stopwatch/blob/master/version.txt)
 
+## PureMVC Utilities Used
+* [State Machine](https://github.com/PureMVC/puremvc-haxe-util-statemachine/wiki)
+
 ## Platforms / Technologies
 * [Haxe](http://en.wikipedia.org/wiki/Haxe)
 * [xinf](https://github.com/dturing/xinf)
